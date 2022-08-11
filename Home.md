@@ -1,26 +1,3 @@
----
-title: "Multi-omic data integration"
-subtitle: "approaches in head-neck cancers from TCGA "
-header-includes:
-  - \usepackage{titling}
-  - \pretitle{\begin{center}
-    \includegraphics[width=2in,height=2in]{d_figures/logo.jpg}\LARGE\\}
-  - \posttitle{\end{center}}
-  - \usepackage{pdflscape}
-  - \newcommand{\blandscape}{\begin{landscape}}
-  - \newcommand{\elandscape}{\end{landscape}}
-output:
-  pdf_document:
-    toc: yes
-    toc_depth: '4'
-    fig_caption: yes
-  html_document:
-    toc: yes
-    toc_depth: 4
----
-
-\newpage
-
 <!-- 
 ====================
 *** INTRODUCTION ***
