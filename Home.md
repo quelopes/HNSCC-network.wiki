@@ -17,7 +17,7 @@ The article can be read on [`Scientific Reports`](http://dx.doi.org/10.1038/s415
 
 The graph data model (`Neo4j` database) was chosen to better explore the connectivity among genes in the co-expressed networks. This model consists mainly of nodes, edges and properties.  
 
-![Figure 1: Data model representation with nodes and edges.](img/HPV-network.png).
+![Figure 1: Data model representation with nodes and edges.](https://github.com/quelopes/HNSCC-network/raw/master/img/HPV-network.png).
 
 ### Neo4j
 
